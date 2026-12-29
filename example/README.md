@@ -1,33 +1,30 @@
-# Examples
+# Flutter Code Editor examples
 
-The single example project contains multiple `main.dart` files:
-https://github.com/akvelon/flutter-code-editor/tree/main/example
+This directory contains four runnable examples of the flutter_code_editor package.
 
-Run any of them for the specific example app.
+## Run on Windows
 
-## 01.minimal
+From the repository root, run:
+    .\scripts\run-example.ps1
 
-![01.minimal](https://raw.githubusercontent.com/akvelon/flutter-code-editor/main/example/images/01.minimal.png)
+The default launches the full CodeField example in Chrome. Flutter and Google Chrome must be installed.
 
-This is the minimal example that uses `CodeController` with an ordinary `TextField`.
+Choose a different example:
+    .\scripts\run-example.ps1 -Example minimal
+    .\scripts\run-example.ps1 -Example themes
+    .\scripts\run-example.ps1 -Example performance
 
-Run this:
-https://github.com/akvelon/flutter-code-editor/tree/main/example/lib/01.minimal
+To run on an attached Android device or emulator instead of Chrome:
+    flutter devices
+    .\scripts\run-example.ps1 -UseConnectedDevice
 
-## 02.code_field
+## Example entry points
 
-![02.code_field](https://raw.githubusercontent.com/akvelon/flutter-code-editor/main/example/images/02.code_field.png)
+| Example | Entry point | Demonstrates |
+| --- | --- | --- |
+| Minimal | lib/01.minimal/main.dart | Basic controller and text field |
+| Code field | lib/02.code_field/main.dart | Gutter, folding, and autocompletion |
+| Themes | lib/03.change_language_theme/main.dart | Dynamic language and theme selection |
+| Performance | lib/04.performance/main.dart | Large-document performance |
 
-`CodeField` widget adds a gutter, code folding, and basic autocompletion.
-
-Run this:
-https://github.com/akvelon/flutter-code-editor/tree/main/example/lib/02.code_field
-
-## 03.change_language_theme
-
-![03.change_language_theme](https://raw.githubusercontent.com/akvelon/flutter-code-editor/main/example/images/03.change_language_theme.png)
-
-This example shows how to change language and theme dynamically.
-
-Run this:
-https://github.com/akvelon/flutter-code-editor/tree/main/example/lib/03.change_language_theme
+The package source and automated tests live in the repository root.
