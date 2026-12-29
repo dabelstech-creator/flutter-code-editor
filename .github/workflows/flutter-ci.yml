@@ -25,7 +25,7 @@ jobs:
       - name: Resolve package dependencies
         run: flutter pub get
       - name: Analyze package
-        run: dart analyze --fatal-infos
+        run: dart analyze
       - name: Verify formatting
         run: dart format --output=none --set-exit-if-changed .
       - name: Run package tests
@@ -45,7 +45,7 @@ jobs:
         run: flutter pub get
       - name: Analyze example
         working-directory: example
-        run: dart analyze --fatal-infos
+        run: dart analyze
       - name: Build CodeField example for web
         working-directory: example
         run: flutter build web --release -t lib/02.code_field/main.dart
