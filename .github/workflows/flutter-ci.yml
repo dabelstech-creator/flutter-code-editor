@@ -49,3 +49,10 @@ jobs:
       - name: Build CodeField example for web
         working-directory: example
         run: flutter build web --release -t lib/02.code_field/main.dart
+      - name: Upload runnable web build
+        uses: actions/upload-artifact@v4
+        with:
+          name: flutter-code-editor-web
+          path: example/build/web/
+          if-no-files-found: error
+          retention-days: 7
